@@ -287,20 +287,37 @@ Each test verifies that pending entity modifications become immediately visible 
 
 ### 🗑️ Added `QueryOptions` Coverage on Stateful `@Delete` Repository
 
-**Jakarta Data — Issue #965 • PR In Progress**
+**Jakarta Data — Issue #965 / PR #1640 • Merged**
 
 Extended the `@QueryOptions` test suite to cover `@Delete` operations on stateful repositories (`Inventory`), ensuring that pending entity modifications are properly flushed prior to delete execution within active transactions.
 
 **What I contributed:**
 
-- Designed stateful repository delete scenarios verifying flush semantics before delete execution.
-- Maintained clean separation from stateless repository tests.
-- Formatted with Spotless and signed off with ECA commit credentials.
+- Added `@Delete` and `@QueryOptions(flush = QueryFlushMode.FLUSH)` method `deleteByPrice(@By("price") double price)` to `Inventory.java`.
+- Authored test `testDeleteWithQueryOptions()` in `StatefulPersistenceEntityTests.java` verifying that pending modifications within an active transaction are flushed before delete execution.
+- Completed the final remaining `@QueryOptions` scenario from issue #965, bringing the Jakarta Data 1.1 TCK suite to 100% completion (all 52 scenarios covered).
+- Validated with Checkstyle (0 violations), 8 passing TCK tests, and signed off under ECA.
 
-🔗 [Issue #965](https://github.com/jakartaee/data/issues/965)
+🔗 [Issue #965](https://github.com/jakartaee/data/issues/965) • [Merged PR #1640](https://github.com/jakartaee/data/pull/1640)
 
 ---
 
+### ☕ Added TCK Coverage for Java Records as Embeddables
+
+**Jakarta Persistence — Issue #647 / PR #1221 • Merged**
+
+Expanded Jakarta Persistence 3.2 TCK coverage for Java records functioning as embeddables (`@Embeddable`) and composite primary keys (`@EmbeddedId` / `@IdClass`).
+
+**What I contributed:**
+
+- Added `recordEmbeddableJpqlQueryTest` covering JPQL path navigation, component projection, direct embeddable record selection, and parameter binding (`WHERE b.location = :loc`).
+- Added `recordEmbeddableUpdateTest` verifying entity mutations via immutable record instance assignment.
+- Added `recordPrimaryKeyQueryTest` testing record-based composite primary keys under both `@EmbeddedId` and `@IdClass`.
+- Formatted with GlassFish copyright standards, passing all build checks and verified across upstream CI.
+
+🔗 [Issue #647](https://github.com/jakartaee/persistence/issues/647) • [Merged PR #1221](https://github.com/jakartaee/persistence/pull/1221)
+
+---
 ### 📜 Specification Contribution: Section 6.4 Jakarta Persistence Integration
 
 **Jakarta Data — Issue #1618 • Proposed**
@@ -539,7 +556,8 @@ BeanDefinitionSummaryTest:
 | Jakarta Data TCK | Jakarta Data | Async exceptional completion | [PR #1556](https://github.com/jakartaee/data/pull/1556) • **Merged** |
 | Jakarta Data TCK | Jakarta Data | `QueryOptions` / `JakartaQuery` flush semantics | [PR #1561](https://github.com/jakartaee/data/pull/1561) • **Merged** |
 | Jakarta Data TCK | Jakarta Data | `QueryOptions` on `@Find`, `@Query`, `@NativeQuery` | [PR #1567](https://github.com/jakartaee/data/pull/1567) • **Merged** |
-| Jakarta Data TCK | Jakarta Data | `@Delete` with `@QueryOptions` flush coverage | [Issue #965](https://github.com/jakartaee/data/issues/965) • Open |
+| Jakarta Data TCK | Jakarta Data | `@Delete` with `@QueryOptions` flush coverage | [PR #1640](https://github.com/jakartaee/data/pull/1640) • **Merged** |
+| Jakarta Persistence TCK | Jakarta Persistence | Java records as `@Embeddable` & `@EmbeddedId` / `@IdClass` | [PR #1221](https://github.com/jakartaee/persistence/pull/1221) • **Merged** |
 | Jakarta Data Specification | Jakarta Data | Section 6.4 Jakarta Persistence integration text | [Issue #1618](https://github.com/jakartaee/data/issues/1618) • Proposed |
 | Domain modeling | Jakarta Agentic AI | JSR 354 `MonetaryAmount` in `BankTransaction` | [PR #59](https://github.com/jakartaee/agentic-ai/pull/59) • **Merged** |
 | Domain modeling | Spring Lens | Immutable `BeanDefinitionSummary` record | [PR #270](https://github.com/sdlc-pro/spring-lens/pull/270) • **Merged** |
