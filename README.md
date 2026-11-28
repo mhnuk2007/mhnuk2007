@@ -1,5 +1,7 @@
 <div align="center">
 
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,12,20&height=180&section=header&text=Mohan%20Lal&fontSize=70&fontAlignY=35&animation=fadeIn&fontColor=FFFFFF" alt="Mohan Lal animated header" />
+
 # Mohan Lal
 
 **Java Full-Stack Developer · Spring Boot · Microservices · Jakarta EE**  
@@ -65,7 +67,7 @@ A curated collection of 325+ Java solutions organized around data structures, al
 
 ### Eclipse GlassFish
 
-- **[PR #26323](https://github.com/eclipse-ee4j/glassfish/pull/26323) — Merged:** Added a Jakarta NoSQL TCK runner. The profile activity snapshot reports 1,210 additions and 5 deletions.
+- **[PR #26323](https://github.com/eclipse-ee4j/glassfish/pull/26323) — Merged:** Added a Jakarta NoSQL TCK runner.
 - **[PR #26284](https://github.com/eclipse-ee4j/glassfish/pull/26284) — Merged:** Fixed Surefire discovery for NoSQL TCK classes.
 - **[PR #26218](https://github.com/eclipse-ee4j/glassfish/pull/26218) — Merged:** Added MongoDB Jakarta Data repository smoke-test coverage.
 
@@ -131,5 +133,7 @@ I’m especially interested in distributed financial workflows, transaction sema
 **Open to backend engineering, enterprise Java, full-stack development, and open-source collaboration.**
 
 [Portfolio](https://mhnuk2007.github.io/) · [LinkedIn](https://linkedin.com/in/mhnuk2007/) · [LeetCode](https://leetcode.com/u/mhnuk2007/)
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,12,20&height=120&section=footer" alt="Footer banner" />
 
 </div>
