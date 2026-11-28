@@ -2,10 +2,7 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,12,20&height=180&section=header&text=Mohan%20Lal&fontSize=70&fontAlignY=35&animation=fadeIn&fontColor=FFFFFF" alt="Mohan Lal animated header" />
 
-# Mohan Lal
-
-**Java Full-Stack Developer · Spring Boot · Microservices · Jakarta EE**  
-**Open-Source Contributor · Docker · Kubernetes · AWS · Always Learning & Building**
+<img src="https://readme-typing-svg.herokuapp.com/?font=Fira+Code&weight=600&size=24&pause=1000&color=6366F1&center=true&vCenter=true&width=900&lines=Hi%2C+I%27m+Mohan+Lal;Java+Full-Stack+Developer+%C2%B7+Spring+Boot+%C2%B7+Microservices+%C2%B7+Jakarta+EE;Open-Source+Contributor+%C2%B7+Docker+%C2%B7+Kubernetes+%C2%B7+AWS;Always+Learning+%26+Building" alt="Typing animation: Mohan Lal and developer profile" />
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-Visit-6366F1?style=for-the-badge&logo=google-chrome&logoColor=white)](https://mhnuk2007.github.io/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-mhnuk2007-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/mhnuk2007/)
