@@ -21,13 +21,15 @@ I’m a self-taught software engineer building backend and full-stack applicatio
 
 ## 🚀 Featured Projects
 
-### 💳 [FinSim — Financial Network Simulator](https://github.com/mhnuk2007/finsim)
+### 💳 [FinSim — Financial Network Simulator](https://finsim.mhnuk2007.tech/)
 An open-source simulator for connecting independent financial institutions across a shared `finsim/v1` contract, running realistic payment workflows, and injecting reproducible distributed-systems failures.
 
 - **Orchestration & Recovery:** Idempotent `DEBIT`/`CREDIT` workflows, `UNKNOWN` state handling, and ADR 0001 forward reconciliation/reversal
 - **Polyglot Conformance:** Independent sample banks in **Java, Python (FastAPI), Node.js/TypeScript, and Go** verified by Hurl and `finsim verify`
 - **Chaos & Replay:** Stage-targeted fault injection (`DELAY`, `TIMEOUT`, `DUPLICATE_DELIVERY`, `RESPONSE_LOST_AFTER_PROCESSING`), `DiscreteVirtualClock` virtual time, execution traces, and `jqwik` property tests
 - **Architecture & Stack:** Spring Modulith, ArchUnit, PostgreSQL 17, Flyway, Testcontainers, React 19 Simulation Cockpit (`web/`), Next.js 15 Docs Hub (`site/`), and Caddy TLS deployment
+
+[Live site](https://finsim.mhnuk2007.tech/) · [Simulation Cockpit](https://finsim.mhnuk2007.tech/cockpit/) · [Repository](https://github.com/mhnuk2007/finsim)
 
 ![Java](https://img.shields.io/badge/Java-21-ED8B00?style=flat-square&logo=openjdk&logoColor=white) ![Spring Boot](https://img.shields.io/badge/Spring_Boot-4-6DB33F?style=flat-square&logo=spring-boot&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-17-316192?style=flat-square&logo=postgresql&logoColor=white) ![React](https://img.shields.io/badge/React-19-20232A?style=flat-square&logo=react&logoColor=61DAFB) ![Next.js](https://img.shields.io/badge/Next.js-15-000000?style=flat-square&logo=nextdotjs&logoColor=white)
 
@@ -83,7 +85,7 @@ A curated collection of 325+ Java solutions organized around data structures, al
 ---
 
 ## 🗓️ Recent Activity Highlights
-- **December 2026:** Maintained FinSim through Milestone 1 hardening across 11+ contributors—shipping Go/Python/Node/Java sample-bank parity, stage-targeted `RESPONSE_LOST_AFTER_PROCESSING` faults, `finsim/scenario/v1` + `DiscreteVirtualClock` replay, and unified `web/` + `site/` Caddy deployment; expanded `jakarta-data-tck-ee-runner` with cross-provider Surefire reporting and contributor roadmap docs.
+- **December 2026:** Launched [finsim.mhnuk2007.tech](https://finsim.mhnuk2007.tech/) and [Simulation Cockpit](https://finsim.mhnuk2007.tech/cockpit/) while maintaining FinSim across 11+ contributors (Go/Python/Node/Java sample-bank parity, stage-targeted `RESPONSE_LOST_AFTER_PROCESSING` faults, `finsim/scenario/v1` + `DiscreteVirtualClock` replay); expanded `jakarta-data-tck-ee-runner` with cross-provider Surefire reporting and contributor roadmap docs.
 - **November 2026:** Merged GlassFish Jakarta NoSQL TCK runner (`#26323`), Jakarta Data (`#1640`), and Jakarta Persistence (`#1221`) TCK contributions; opened Open Liberty `#36370`; launched FinSim's architecture, conformance suite, and contributor program.
 - **October 2026:** Delivered a major development release on the Seniority Portal, including pension and pay-fixation calculator integration.
 - **August–September 2026:** Landed multiple Jakarta Data TCK, Eclipse JNoSQL class-loading/async, and Jakarta Agentic AI contributions.
@@ -93,10 +95,10 @@ A curated collection of 325+ Java solutions organized around data structures, al
 ---
 
 ## 🛠️ Technical Focus
-**Backend:** Java 21 · Spring Boot · Jakarta EE · REST APIs · Microservices · Spring Modulith · Python (FastAPI) · Go
-**Enterprise Java:** Jakarta Data · Jakarta Persistence · Jakarta NoSQL · Arquillian · Open Liberty · GlassFish · WildFly
-**Frontend:** React · Next.js · Angular · TypeScript · Tailwind CSS
-**Data & DevOps:** PostgreSQL · Flyway · Testcontainers · Docker · Caddy · Kubernetes · AWS · Terraform · GitHub Actions
+- **Backend:** Java 21 · Spring Boot · Jakarta EE · REST APIs · Microservices · Spring Modulith · Python (FastAPI) · Go
+- **Enterprise Java:** Jakarta Data · Jakarta Persistence · Jakarta NoSQL · Arquillian · Open Liberty · GlassFish · WildFly
+- **Frontend:** React · Next.js · Angular · TypeScript · Tailwind CSS
+- **Data & DevOps:** PostgreSQL · Flyway · Testcontainers · Docker · Caddy · Kubernetes · AWS · Terraform · GitHub Actions
 
 I’m especially interested in distributed financial workflows, transaction semantics, service discovery, class loading, TCK development, and reliable testing across runtimes.
 
@@ -116,7 +118,7 @@ I’m especially interested in distributed financial workflows, transaction sema
 
 **Open to backend engineering, enterprise Java, full-stack development, and open-source collaboration.**
 
-[Portfolio](https://mhnuk2007.github.io/) · [LinkedIn](https://linkedin.com/in/mhnuk2007/) · [LeetCode](https://leetcode.com/u/mhnuk2007/)
+[Portfolio](https://mhnuk2007.github.io/) · [FinSim Live](https://finsim.mhnuk2007.tech/) · [LinkedIn](https://linkedin.com/in/mhnuk2007/) · [LeetCode](https://leetcode.com/u/mhnuk2007/)
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,12,20&height=120&section=footer" alt="Footer banner" />
 
