@@ -58,6 +58,8 @@ A curated collection of 325+ Java solutions organized around data structures, al
 
 ## 🌍 Selected Open-Source Contributions
 
+See the [full public GitHub contribution inventory](https://github.com/mhnuk2007/my-contributions) (snapshot: 20 Dec 2026): **236 listed contributions**—75 authored issues, 148 authored pull requests, and 13 pull requests associated with the account through GitHub's public `reviewed-by` search. The inventory covers public, indexed activity; see its README for methodology.
+
 ### Eclipse GlassFish
 - **[PR #26323](https://github.com/eclipse-ee4j/glassfish/pull/26323) — Merged:** Added the Jakarta NoSQL TCK runner.
 - **[PR #26218](https://github.com/eclipse-ee4j/glassfish/pull/26218) — Merged:** Added MongoDB Jakarta Data repository smoke-test coverage.
