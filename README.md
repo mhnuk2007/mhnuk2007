@@ -4,7 +4,7 @@
 
 <img src="https://readme-typing-svg.herokuapp.com/?font=Fira+Code&weight=600&size=24&pause=1000&color=6366F1&center=true&vCenter=true&width=900&lines=Hi%2C+I%27m+Mohan+Lal;Java+Backend+%26+Distributed+Systems+Engineer;Spring+Boot+%C2%B7+Jakarta+EE+%C2%B7+TCK+Infrastructure;Open-Source+Contributor+%C2%B7+Always+Building" alt="Typing animation: Mohan Lal and developer profile" />
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-6366F1?style=for-the-badge&logo=google-chrome&logoColor=white)](https://mhnuk2007.github.io/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-6366F1?style=for-the-badge&logo=google-chrome&logoColor=white)](https://mhnuk2007.tech/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-mhnuk2007-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/mhnuk2007/)
 [![LeetCode](https://img.shields.io/badge/LeetCode-mhnuk2007-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/u/mhnuk2007/)
 [![GitHub](https://img.shields.io/badge/GitHub-mhnuk2007-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/mhnuk2007)
@@ -118,7 +118,7 @@ I’m especially interested in distributed financial workflows, transaction sema
 
 **Open to backend engineering, enterprise Java, full-stack development, and open-source collaboration.**
 
-[Portfolio](https://mhnuk2007.github.io/) · [FinSim Live](https://finsim.mhnuk2007.tech/) · [LinkedIn](https://linkedin.com/in/mhnuk2007/) · [LeetCode](https://leetcode.com/u/mhnuk2007/)
+[Portfolio](https://mhnuk2007.tech/) · [FinSim Live](https://finsim.mhnuk2007.tech/) · [LinkedIn](https://linkedin.com/in/mhnuk2007/) · [LeetCode](https://leetcode.com/u/mhnuk2007/)
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,12,20&height=120&section=footer" alt="Footer banner" />
 
