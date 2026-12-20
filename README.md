@@ -1,52 +1,111 @@
-<div align="center">
+<img src="./assets/mohan-lal.svg" alt="Mohan Lal · Java Full-Stack Developer" width="100%" />
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,12,20&height=180&section=header&text=Mohan%20Lal&fontSize=70&fontAlignY=35&animation=fadeIn&fontColor=FFFFFF" alt="Mohan Lal" />
+<p align="center">
+  <a href="https://mhnuk2007.tech/"><strong>Portfolio</strong></a> &nbsp;·&nbsp;
+  <a href="https://linkedin.com/in/mhnuk2007/">LinkedIn</a> &nbsp;·&nbsp;
+  <a href="https://finsim.mhnuk2007.tech/cockpit/">FinSim demo</a> &nbsp;·&nbsp;
+  <a href="https://github.com/mhnuk2007/my-contributions">Contributions</a>
+</p>
 
-<img src="https://readme-typing-svg.herokuapp.com/?font=Fira+Code&weight=600&size=24&pause=1000&color=6366F1&center=true&vCenter=true&width=900&lines=Java+Full-Stack+Developer;Spring+Boot+%C2%B7+Jakarta+EE+%C2%B7+React;Distributed+Systems+%C2%B7+Open+Source" alt="Java full-stack developer working with Spring Boot, Jakarta EE and React" />
+I’m **Mohan Lal**, a self-taught Java full-stack developer. I created [FinSim](https://github.com/mhnuk2007/finsim), an open-source payment network simulator built with **Spring Boot** and **React**, and I’m its [lead maintainer](https://github.com/mhnuk2007/finsim/blob/main/GOVERNANCE.md).
 
-[Portfolio](https://mhnuk2007.tech/) · [LinkedIn](https://linkedin.com/in/mhnuk2007/) · [LeetCode](https://leetcode.com/u/mhnuk2007/) · [FinSim demo](https://finsim.mhnuk2007.tech/cockpit/)
+I also write **Jakarta EE** compatibility tests. I’m especially interested in what happens when a transaction ends, a response goes missing or two Java runtimes interpret the same API differently.
 
-</div>
+## Eclipse release recognition
 
-I’m Mohan Lal, a self-taught **Java full-stack developer**. I build payment simulations with **Spring Boot** and **React**, and I write compatibility tests for **Jakarta EE**. I’m especially interested in what happens when two services disagree about whether a transaction succeeded.
+**[Eclipse JNoSQL 1.1.17](https://www.eclipse.org/lists/jnosql-dev/msg00711.html)** · Otavio Santana thanked me by name in the release announcement. I added [asynchronous repository methods](https://github.com/eclipse-jnosql/jnosql/pull/764) using `CompletionStage`, improved [service discovery across class loaders](https://github.com/eclipse-jnosql/jnosql/pull/769) and fixed [access to page totals after a transaction ends](https://github.com/eclipse-jnosql/jnosql-extensions/pull/209).
 
-## [FinSim](https://github.com/mhnuk2007/finsim) · Financial network simulator
+**[Eclipse GlassFish 8.0.5](https://github.com/eclipse-ee4j/glassfish/releases/tag/8.0.5)** · My first GlassFish contribution was a [MongoDB smoke test for Jakarta Data repositories](https://github.com/eclipse-ee4j/glassfish/pull/26218). Both the release notes and the [OmniFish announcement](https://omnifish.ee/eclipse-glassfish-8-0-5/) credit that work.
 
-**What if a bank credits $50 but its reply never arrives?** In [this replayable scenario](https://github.com/mhnuk2007/finsim/blob/main/docs/scenarios/lost-credit-timeout-and-recovery.yaml), FinSim marks the transfer as `UNKNOWN`. Once the transfer reaches `COMPLETED`, the test checks both balances to confirm that the $50 moved only once.
+## FinSim · What happens when a payment times out?
 
-I built FinSim with Spring Boot and Spring Modulith so developers can reproduce payment failures using synthetic money. Four sample banks implement the same API in Java, Python, TypeScript and Go.
+A bank credits a customer’s account, but its reply gets lost. **Can the sender safely retry?**
 
-- [Card authorizations](https://github.com/mhnuk2007/finsim/pull/296) let you place a hold, capture part of it or advance the virtual clock until it expires.
-- [A 50-scenario integration test](https://github.com/mhnuk2007/finsim/pull/294) uses PostgreSQL and Testcontainers to check that one simulation’s state doesn’t leak into the next.
+In [this simulated transfer](https://github.com/mhnuk2007/finsim/blob/main/docs/scenarios/lost-credit-timeout-and-recovery.yaml), FinSim records the outcome as `UNKNOWN` and blocks a new attempt until it reconciles the transfer with the receiving bank. The replay checks both balances to confirm the money moved exactly once.
 
-**[Try the Simulation Cockpit](https://finsim.mhnuk2007.tech/cockpit/)** · [Read the docs](https://finsim.mhnuk2007.tech/) · [Contribute a sample bank](https://github.com/mhnuk2007/finsim/blob/main/CONTRIBUTING.md)
+You can reproduce this failure with synthetic money. Four sample banks implement the same HTTP contract in Java, Python, TypeScript and Go.
 
-## [Jakarta Data TCK Runner](https://github.com/mhnuk2007/jakarta-data-tck-ee-runner)
+**[Try the Simulation Cockpit](https://finsim.mhnuk2007.tech/cockpit/)** · [Source](https://github.com/mhnuk2007/finsim) · [Docs](https://finsim.mhnuk2007.tech/) · [Contribute a sample bank](https://github.com/mhnuk2007/finsim/blob/main/CONTRIBUTING.md)
 
-When a Jakarta Data test fails, I want to know whether it fails on other servers too. My Maven and Arquillian runner lets me pick individual tests from the Jakarta Data 1.1 Technology Compatibility Kit (TCK) and compare Surefire reports side by side without rebuilding each server.
+<details>
+<summary><strong>Inside FinSim</strong> · Replay the scenario and explore the architecture</summary>
 
-I’ve verified async and persistence tests on **Open Liberty** and CDI tests on **GlassFish 8**. The **WildFly** module is integrated and still needs verification.
+To check that the replay produces the same trace, run this from the repository root with the FinSim CLI installed.
 
-[See the test matrix and setup guide](https://github.com/mhnuk2007/jakarta-data-tck-ee-runner/blob/main/TESTING.md)
+```sh
+finsim scenario run docs/scenarios/lost-credit-timeout-and-recovery.yaml --verify-replay
+```
 
-## Open-source contributions
+- **Accounting.** The [double-entry ledger](https://github.com/mhnuk2007/finsim/blob/main/docs/architecture/ledger.md) keeps an append-only journal in PostgreSQL. Each entry must balance independently in every currency.
+- **Card payments.** A [card authorization](https://github.com/mhnuk2007/finsim/pull/296) reserves funds. You can capture part of the amount, void the hold or advance the virtual clock to test expiry.
+- **Repeatability.** [Snapshots and resets](https://github.com/mhnuk2007/finsim/blob/main/docs/architecture/simulation-lifecycle.md) let you start again from a known state. A [50-scenario test suite](https://github.com/mhnuk2007/finsim/pull/294) reuses idempotency keys across runs to detect state leaking between simulations.
+- **Architecture.** Spring Boot and Spring Modulith organize the backend. ArchUnit checks module boundaries, jqwik tests balance invariants, and Testcontainers runs integration tests against PostgreSQL. The React cockpit displays the transfer trace.
 
-| Project | Merged changes |
+</details>
+
+## Jakarta EE · Testing across Java runtimes
+
+I built the [Jakarta Data TCK Runner](https://github.com/mhnuk2007/jakarta-data-tck-ee-runner) to run individual tests from the Jakarta Data 1.1 Technology Compatibility Kit (TCK) without rebuilding an application server. It uses Maven and Arquillian to launch tests and compares Surefire reports side by side.
+
+**Why a fresh `EntityManager` matters.** During [a Jakarta Persistence review](https://github.com/jakartaee/persistence/pull/1249#discussion_r4984293750), I changed a value from `10` to `20` through JDBC. Reusing the same `EntityManager` on Hibernate hid the stale read. With a fresh one, I reproduced the same result on Hibernate and EclipseLink. A normal read returned `10`, while `CacheRetrieveMode.BYPASS` returned `20`.
+
+<details>
+<summary><strong>Runner verification</strong> · Open Liberty, GlassFish and WildFly</summary>
+
+| Runtime | What I’ve verified |
 | --- | --- |
-| Eclipse GlassFish | Built the [Jakarta NoSQL TCK runner](https://github.com/eclipse-ee4j/glassfish/pull/26323) and added a [MongoDB smoke test](https://github.com/eclipse-ee4j/glassfish/pull/26218) for Jakarta Data repositories. |
-| Jakarta Data | Tested [duplicate IDs in async inserts](https://github.com/jakartaee/data/pull/1556) and [flush behavior for stateful `@Delete` methods](https://github.com/jakartaee/data/pull/1640). |
-| Jakarta Persistence | Expanded coverage for [Java records as embeddables and primary keys](https://github.com/jakartaee/persistence/pull/1221). |
-| Eclipse JNoSQL | Added [`CompletionStage` return types](https://github.com/eclipse-jnosql/jnosql/pull/764) and fixed [access to page totals after a transaction ends](https://github.com/eclipse-jnosql/jnosql-extensions/pull/209). |
-| Spring Lens | Implemented an [immutable summary of Spring bean definitions](https://github.com/sdlc-pro/spring-lens/pull/270) with validation and unit tests. |
+| Open Liberty | All three async tests passed, including exceptional completion. I also verified stateful persistence tests with Derby. |
+| Eclipse GlassFish 8 | Both CDI tests passed. Async and persistence testing is still in progress. |
+| WildFly | The Maven module compiles. Runtime verification is pending. |
 
-[Browse my public issues, pull requests and reviews](https://github.com/mhnuk2007/my-contributions)
+[Setup instructions and test matrix](https://github.com/mhnuk2007/jakarta-data-tck-ee-runner/blob/main/TESTING.md)
 
-## More of my work
+</details>
 
-- **[Distributed Job Scheduler](https://github.com/mhnuk2007/jobscheduler)** uses Spring Boot and PostgreSQL’s `SKIP LOCKED` to let multiple workers claim jobs concurrently.
-- **[Seniority & Retirement Portal](https://seniorityportal.mhnuk2007.tech/)** helps college teachers in Sindh explore seniority lists, retirement dates and pension estimates. Built with Next.js, TypeScript and PostgreSQL.
-- I organize my **[Java solutions to LeetCode problems](https://github.com/mhnuk2007/leetcodepractice)** by data structure and algorithm.
+## Selected upstream contributions
+
+My [public contribution inventory](https://github.com/mhnuk2007/my-contributions) records **21 merged pull requests across 8 repositories outside my account** as of December 20, 2026.
+
+| Project | Selected merged work |
+| --- | --- |
+| Eclipse GlassFish | Added a [Jakarta NoSQL TCK runner](https://github.com/eclipse-ee4j/glassfish/pull/26323) for 19 suites using Arquillian and MongoDB Testcontainers. |
+| Jakarta Data | Tested [async inserts with duplicate IDs](https://github.com/jakartaee/data/pull/1556) and [flush behavior for stateful deletes](https://github.com/jakartaee/data/pull/1640). |
+| Jakarta Persistence | Expanded compatibility tests for [Java records as embeddables and primary keys](https://github.com/jakartaee/persistence/pull/1221). |
+| Spring Lens | Added an [immutable summary of Spring bean definitions](https://github.com/sdlc-pro/spring-lens/pull/270) with validation and defensive copying. |
+
+<details>
+<summary><strong>More contributions</strong> · Class loading, query options, API design and proposed fixes</summary>
+
+- **Eclipse JNoSQL.** After [fixing provider lookup](https://github.com/eclipse-jnosql/jnosql/pull/765), I [proposed a shared utility](https://github.com/eclipse-jnosql/jnosql/issues/766) and [migrated callers](https://github.com/eclipse-jnosql/jnosql/pull/784). See the [core](https://github.com/eclipse-jnosql/jnosql/releases/tag/1.1.17) and [extensions](https://github.com/eclipse-jnosql/jnosql-extensions/releases/tag/1.1.17) release notes.
+- **Jakarta Data.** I added tests for `@QueryOptions` on [`@JakartaQuery`](https://github.com/jakartaee/data/pull/1561) and [four other repository annotations](https://github.com/jakartaee/data/pull/1567).
+- **Jakarta Agentic AI.** I introduced [JSR 354 monetary amounts](https://github.com/jakartaee/agentic-ai/pull/59) in the bank transaction model and [packaged the API as an OSGi bundle](https://github.com/jakartaee/agentic-ai/pull/66).
+- **Proposed fixes.** I submitted patches for [HTTP timestamp precision in Jakarta Servlet](https://github.com/jakartaee/servlet/pull/1124), [closed JAR files in GlassFish](https://github.com/eclipse-ee4j/glassfish/pull/26349) and [persistence-unit initialization in Open Liberty](https://github.com/OpenLiberty/open-liberty/pull/36370).
+
+</details>
+
+## More projects
+
+- **[College Teachers Seniority & Retirement Portal](https://seniorityportal.mhnuk2007.tech/)** · An independent civic project for educators in Sindh. It brings 24 seniority lists, retirement schedules and pension estimates into one searchable Next.js application.
+- **[Distributed Job Scheduler](https://github.com/mhnuk2007/jobscheduler)** · Spring Boot workers use PostgreSQL’s `FOR UPDATE SKIP LOCKED` to claim jobs concurrently. Failed jobs retry with exponential backoff and can be replayed after retries run out.
+- **[Online Exam & Result Management System](https://github.com/mhnuk2007/oerms)** · A Next.js interface and Spring Boot services for creating exams, submitting attempts and processing results, with Kafka for asynchronous events.
+
+<details>
+<summary><strong>Tools I use and topics I’m exploring</strong></summary>
+
+| Area | Tools |
+| --- | --- |
+| Java services | Spring Boot, Spring Modulith, Spring Security, Jakarta EE, JPA, Hibernate |
+| Testing | JUnit, Arquillian, Testcontainers, ArchUnit, jqwik |
+| Data and messaging | PostgreSQL, MySQL, MongoDB, Flyway, Kafka, Redis |
+| Frontend | TypeScript, React, Next.js, Angular, Tailwind CSS |
+| Build and delivery | Maven, Gradle, Docker, GitHub Actions |
+
+I’m also exploring Spring AI and vector search with pgvector. I keep my [Java algorithm solutions](https://github.com/mhnuk2007/leetcodepractice) organized by problem-solving pattern.
+
+</details>
 
 ---
 
-I’m open to **Java backend and full-stack roles** and **open-source collaboration**. [Connect with me on LinkedIn](https://linkedin.com/in/mhnuk2007/).
+I’m open to **Java backend and full-stack roles**. If you’re working on payment recovery or Jakarta EE compatibility, I’d love to compare notes.
+
+[Connect on LinkedIn](https://linkedin.com/in/mhnuk2007/) · [Visit my portfolio](https://mhnuk2007.tech/) · [LeetCode](https://leetcode.com/u/mhnuk2007/)
