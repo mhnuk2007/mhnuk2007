@@ -104,6 +104,14 @@ I’m also exploring Spring AI and vector search with pgvector. I keep my [Java 
 
 </details>
 
+## 📈 GitHub Analytics
+<div align="center">
+
+<img src="https://github-readme-stats.vercel.app/api?username=mhnuk2007&show_icons=true&theme=react&bg_color=0D1117&hide_border=true" alt="GitHub statistics" />
+<img src="https://streak-stats.demolab.com/?user=mhnuk2007&theme=react&background=0D1117&ring=6366F1&fire=6366F1&currStreakLabel=6366F1&hide_border=true" alt="GitHub contribution streak" />
+
+</div>
+
 ---
 
 I’m open to **Java backend and full-stack roles**. If you’re working on payment recovery or Jakarta EE compatibility, I’d love to compare notes.
