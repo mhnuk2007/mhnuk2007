@@ -1,63 +1,41 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="232" viewBox="0 0 1120 232" role="img" aria-labelledby="title desc">
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="260" viewBox="0 0 1120 260" role="img" aria-labelledby="title desc">
   <title id="title">Mohan Lal · Java Backend Engineer</title>
-  <desc id="desc">A service connects two endpoints to a server and a database. Light pulses follow the connections.</desc>
+  <desc id="desc">Spring Boot, Jakarta EE and distributed systems. Eclipse and Jakarta EE open-source contributor.</desc>
   <defs>
-    <linearGradient id="bg" x2="100%" y2="35%">
-      <stop stop-color="#0b1428"/><stop offset=".55" stop-color="#10243d"/><stop offset="1" stop-color="#0d1831"/>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="0.35">
+      <stop stop-color="#0b1428"/><stop offset="0.6" stop-color="#0e1e38"/><stop offset="1" stop-color="#0b1428"/>
     </linearGradient>
-    <radialGradient id="light">
-      <stop stop-color="#20d8ce" stop-opacity=".24"/><stop offset="1" stop-color="#20d8ce" stop-opacity="0"/>
+    <radialGradient id="glow" cx="0.82" cy="0.5" r="0.55">
+      <stop stop-color="#20d8ce" stop-opacity="0.16"/><stop offset="1" stop-color="#20d8ce" stop-opacity="0"/>
     </radialGradient>
-    <pattern id="grid" width="22" height="22" patternUnits="userSpaceOnUse" x="9" y="6">
-      <circle cx="6" cy="6" r="1.4" fill="#83a9c8" opacity=".24"/>
-    </pattern>
-    <linearGradient id="fade">
-      <stop offset=".36" stop-color="black"/><stop offset=".62" stop-color="white"/>
-    </linearGradient>
-    <mask id="mask"><rect width="1120" height="232" fill="url(#fade)"/></mask>
     <style>
-      @keyframes flow { from { stroke-dashoffset: 0; } to { stroke-dashoffset: -264; } }
+      @keyframes pulse { from { stroke-dashoffset: 0; } to { stroke-dashoffset: -180; } }
       @media (prefers-reduced-motion: no-preference) {
-        .signal { animation: flow 4s linear -0.8s infinite; }
-        .return { animation-direction: reverse; animation-delay: -2.5s; }
+        .signal { animation: pulse 5s linear infinite; }
       }
+      .name { font: 700 76px 'Segoe UI', Inter, Helvetica, Arial, sans-serif; letter-spacing: -2px; }
+      .role { font: 600 34px 'Segoe UI', Inter, Helvetica, Arial, sans-serif; }
+      .sub  { font: 400 21px 'Segoe UI', Inter, Helvetica, Arial, sans-serif; letter-spacing: 0.4px; }
     </style>
   </defs>
-  <rect width="1120" height="232" rx="20" fill="url(#bg)"/>
-  <rect width="1120" height="232" rx="20" fill="url(#grid)" mask="url(#mask)"/>
-  <ellipse cx="832" cy="116" rx="240" ry="116" fill="url(#light)"/>
-  <g font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif">
-    <text x="54" y="115" fill="#f8fafc" font-size="86" font-weight="700" letter-spacing="-3">Mohan Lal</text>
-    <text x="58" y="172" fill="#65e7d5" font-weight="500" font-size="35">Java Backend Engineer</text>
+  <rect width="1120" height="260" rx="18" fill="url(#bg)"/>
+  <rect width="1120" height="260" rx="18" fill="url(#glow)"/>
+  <rect x="0" y="257" width="1120" height="3" fill="#20d8ce" opacity="0.55"/>
+  <g>
+    <text class="name" x="56" y="108" fill="#f2f7fc">Mohan Lal</text>
+    <text class="role" x="58" y="162" fill="#65e7d5">Java Backend Engineer</text>
+    <text class="sub" x="58" y="204" fill="#9fb3c8">Spring Boot · Jakarta EE · Distributed Systems</text>
   </g>
-  <g fill="none" stroke-linecap="round" stroke-linejoin="round">
-    <!-- The dashed strokes also provide static highlights when motion is disabled. -->
-    <g stroke-width="3">
-      <path d="M638 57H709Q727 57 727 75V88Q727 106 745 106H788 M876 106H920Q938 106 938 88V75Q938 57 956 57H999" stroke="#288e92"/>
-      <path d="M638 175H709Q727 175 727 157V144Q727 126 745 126H788 M876 126H920Q938 126 938 144V157Q938 175 956 175H999" stroke="#5378ac"/>
-      <g stroke-dasharray="18 246" stroke-width="4">
-        <path class="signal" stroke="#73fbe1" stroke-dashoffset="-52" d="M638 57H709Q727 57 727 75V88Q727 106 745 106H788 M876 106H920Q938 106 938 88V75Q938 57 956 57H999"/>
-        <path class="signal return" stroke="#a1c9ff" stroke-dashoffset="-96" d="M638 175H709Q727 175 727 157V144Q727 126 745 126H788 M876 126H920Q938 126 938 144V157Q938 175 956 175H999"/>
-      </g>
-    </g>
-    <g fill="#122f44" stroke-width="2.5">
-      <circle cx="627" cy="57" r="12" stroke="#63edd3"/>
-      <circle cx="627" cy="175" r="12" stroke="#9fc4ff"/>
-      <rect x="782" y="66" width="100" height="100" rx="26" stroke="#67edd9" fill="#102738"/>
-    </g>
-    <circle cx="627" cy="57" r="4" fill="#63edd3"/>
-    <circle cx="627" cy="175" r="4" fill="#9fc4ff"/>
-    <path d="M815 103L802 116 815 129M849 103L862 116 849 129" stroke="#efffff" stroke-width="5.5"/>
-    <path d="M838 95L826 137" stroke="#63edd3" stroke-width="5.5"/>
-    <g stroke="#67edd9" stroke-width="2.5" fill="#10273b">
-      <rect x="998" y="33" width="60" height="19" rx="5"/>
-      <rect x="998" y="62" width="60" height="19" rx="5"/>
-      <path d="M1008 43h3M1008 72h3M1028 52v10M998 57h30"/>
-    </g>
-    <g stroke="#9fc4ff" stroke-width="2.5" fill="#152840">
-      <path d="M999 157v36c0 14 58 14 58 0v-36"/>
-      <path d="M999 175c0 14 58 14 58 0"/>
-      <ellipse cx="1028" cy="157" rx="29" ry="10"/>
-    </g>
+  <g fill="none" stroke-linecap="round">
+    <path d="M760 70 H860 Q880 70 880 90 V110" stroke="#1e4a5e" stroke-width="2.5"/>
+    <path d="M760 190 H860 Q880 190 880 170 V150" stroke="#1e4a5e" stroke-width="2.5"/>
+    <path d="M940 130 H1030" stroke="#1e4a5e" stroke-width="2.5"/>
+    <path class="signal" d="M760 70 H860 Q880 70 880 90 V110" stroke="#65e7d5" stroke-width="2.5" stroke-dasharray="14 166"/>
+    <path class="signal" d="M760 190 H860 Q880 190 880 170 V150" stroke="#65e7d5" stroke-width="2.5" stroke-dasharray="14 166" style="animation-delay:-2.5s"/>
+    <circle cx="748" cy="70" r="7" fill="#0b1428" stroke="#65e7d5" stroke-width="2.5"/>
+    <circle cx="748" cy="190" r="7" fill="#0b1428" stroke="#65e7d5" stroke-width="2.5"/>
+    <rect x="880" y="88" width="84" height="84" rx="20" fill="#0e2238" stroke="#20d8ce" stroke-width="2.5"/>
+    <path d="M908 114 L894 130 L908 146 M936 114 L950 130 L936 146" stroke="#f2f7fc" stroke-width="5" stroke-linejoin="round"/>
+    <circle cx="1042" cy="130" r="7" fill="#0b1428" stroke="#65e7d5" stroke-width="2.5"/>
   </g>
 </svg>
