@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1120" height="232" viewBox="0 0 1120 232" role="img" aria-labelledby="title desc">
-  <title id="title">Mohan Lal · Java Full-Stack Developer</title>
+  <title id="title">Mohan Lal · Java Backend Engineer</title>
   <desc id="desc">A service connects two endpoints to a server and a database. Light pulses follow the connections.</desc>
   <defs>
     <linearGradient id="bg" x2="100%" y2="35%">
@@ -28,7 +28,7 @@
   <ellipse cx="832" cy="116" rx="240" ry="116" fill="url(#light)"/>
   <g font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif">
     <text x="54" y="115" fill="#f8fafc" font-size="86" font-weight="700" letter-spacing="-3">Mohan Lal</text>
-    <text x="58" y="172" fill="#65e7d5" font-weight="500" font-size="35">Java Full-Stack Developer</text>
+    <text x="58" y="172" fill="#65e7d5" font-weight="500" font-size="35">Java Backend Engineer</text>
   </g>
   <g fill="none" stroke-linecap="round" stroke-linejoin="round">
     <!-- The dashed strokes also provide static highlights when motion is disabled. -->

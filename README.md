@@ -1,4 +1,4 @@
-<img src="./assets/mohan-lal.svg" alt="Mohan Lal · Java Full-Stack Developer" width="100%" />
+<img src="./assets/mohan-lal.svg" alt="Mohan Lal · Java Backend Engineer" width="100%" />
 
 <p align="center">
   <a href="https://mhnuk2007.tech/"><strong>Portfolio</strong></a> &nbsp;·&nbsp;
@@ -7,7 +7,7 @@
   <a href="https://github.com/mhnuk2007/my-contributions">Contributions</a>
 </p>
 
-I’m **Mohan Lal**, a self-taught Java full-stack developer. I created [FinSim](https://github.com/mhnuk2007/finsim), an open-source payment network simulator built with **Spring Boot** and **React**, and I’m its [lead maintainer](https://github.com/mhnuk2007/finsim/blob/main/GOVERNANCE.md).
+I’m **Mohan Lal**, a self-taught Java backend engineer. I created [FinSim](https://github.com/mhnuk2007/finsim), an open-source payment network simulator built with **Spring Boot** and **React**, and I’m its [lead maintainer](https://github.com/mhnuk2007/finsim/blob/main/GOVERNANCE.md).
 
 I also write **Jakarta EE** compatibility tests. I’m especially interested in what happens when a transaction ends, a response goes missing or two Java runtimes interpret the same API differently.
 
@@ -64,7 +64,7 @@ I built the [Jakarta Data TCK Runner](https://github.com/mhnuk2007/jakarta-data-
 
 ## Selected upstream contributions
 
-My [public contribution inventory](https://github.com/mhnuk2007/my-contributions) records **21 merged pull requests across 8 repositories outside my account** as of December 20, 2026.
+My [public contribution inventory](https://github.com/mhnuk2007/my-contributions) records **19 merged upstream pull requests in Eclipse, Jakarta EE and Spring-ecosystem projects (21 merged upstream in total)** as of December 24, 2026.
 
 | Project | Selected merged work |
 | --- | --- |
@@ -85,8 +85,8 @@ My [public contribution inventory](https://github.com/mhnuk2007/my-contributions
 
 ## More projects
 
-- **[College Teachers Seniority & Retirement Portal](https://seniorityportal.mhnuk2007.tech/)** · An independent civic project for educators in Sindh. It brings 24 seniority lists, retirement schedules and pension estimates into one searchable Next.js application.
-- **[Distributed Job Scheduler](https://github.com/mhnuk2007/jobscheduler)** · Spring Boot workers use PostgreSQL’s `FOR UPDATE SKIP LOCKED` to claim jobs concurrently. Failed jobs retry with exponential backoff and can be replayed after retries run out.
+- **[College Teachers Seniority & Retirement Portal](https://seniorityportal.mhnuk2007.tech/)** · An independent civic project for educators in Sindh (not an official Government of Sindh website). It brings 8,634 officers across 24 seniority lists, retirement schedules and pension estimates into one searchable Next.js application. Source repository is private.
+- **[Distributed Job Scheduler](https://github.com/mhnuk2007/jobscheduler)** · Spring Boot workers use PostgreSQL’s `FOR UPDATE SKIP LOCKED` to claim jobs concurrently. Failed jobs retry with exponential backoff and can be replayed after retries run out, supporting reliable execution across worker replicas.
 - **[Online Exam & Result Management System](https://github.com/mhnuk2007/oerms)** · A Next.js interface and Spring Boot services for creating exams, submitting attempts and processing results, with Kafka for asynchronous events.
 
 <details>
@@ -114,6 +114,6 @@ I’m also exploring Spring AI and vector search with pgvector. I keep my [Java 
 
 ---
 
-I’m open to **Java backend and full-stack roles**. If you’re working on payment recovery or Jakarta EE compatibility, I’d love to compare notes.
+I’m open to **remote Java backend and enterprise Java roles**. If you’re working on payment recovery or Jakarta EE compatibility, I’d love to compare notes.
 
 [Connect on LinkedIn](https://linkedin.com/in/mhnuk2007/) · [Visit my portfolio](https://mhnuk2007.tech/) · [LeetCode](https://leetcode.com/u/mhnuk2007/)
