@@ -126,8 +126,8 @@ I’m open to **remote Java backend and enterprise Java roles**. If you’re wor
 ## ▸ GitHub stats
 
 <p align="center">
-  <img height="195" src="https://github-readme-stats.vercel.app/api?username=mhnuk2007&show_icons=true&hide_border=true&bg_color=0b1428&title_color=65e7d5&text_color=e6edf3&icon_color=20d8ce&ring_color=20d8ce&card_width=430" alt="GitHub statistics" />
-  <img height="195" src="https://streak-stats.demolab.com/?user=mhnuk2007&hide_border=true&background=0B1428&ring=20D8CE&fire=65E7D5&currStreakLabel=65E7D5&sideLabels=E6EDF3&dates=9FB3C8&currStreakNum=E6EDF3&sideNums=E6EDF3&stroke=1E3A52" alt="GitHub contribution streak" />
+  <img width="49%" align="top" src="https://github-readme-stats.vercel.app/api?username=mhnuk2007&show_icons=true&hide_border=true&bg_color=0b1428&title_color=65e7d5&text_color=e6edf3&icon_color=20d8ce&ring_color=20d8ce&card_width=430" alt="GitHub statistics" />
+  <img width="49%" align="top" src="https://streak-stats.demolab.com/?user=mhnuk2007&hide_border=true&background=0B1428&card_width=430&card_height=195&ring=20D8CE&fire=65E7D5&currStreakLabel=65E7D5&sideLabels=E6EDF3&dates=9FB3C8&currStreakNum=E6EDF3&sideNums=E6EDF3&stroke=1E3A52" alt="GitHub contribution streak" />
 </p>
 
 <p align="center">
