@@ -104,6 +104,12 @@ I’m also exploring Spring AI and vector search with pgvector. I keep my [Java 
 
 </details>
 
+---
+
+I’m open to **remote Java backend and enterprise Java roles**. If you’re working on payment recovery or Jakarta EE compatibility, I’d love to compare notes.
+
+[Connect on LinkedIn](https://linkedin.com/in/mhnuk2007/) · [Visit my portfolio](https://mhnuk2007.tech/) · [LeetCode](https://leetcode.com/u/mhnuk2007/)
+
 ## 📈 GitHub Analytics
 <div align="center">
 
@@ -111,9 +117,3 @@ I’m also exploring Spring AI and vector search with pgvector. I keep my [Java 
 <img src="https://streak-stats.demolab.com/?user=mhnuk2007&theme=react&background=0D1117&ring=6366F1&fire=6366F1&currStreakLabel=6366F1&hide_border=true" alt="GitHub contribution streak" />
 
 </div>
-
----
-
-I’m open to **remote Java backend and enterprise Java roles**. If you’re working on payment recovery or Jakarta EE compatibility, I’d love to compare notes.
-
-[Connect on LinkedIn](https://linkedin.com/in/mhnuk2007/) · [Visit my portfolio](https://mhnuk2007.tech/) · [LeetCode](https://leetcode.com/u/mhnuk2007/)
