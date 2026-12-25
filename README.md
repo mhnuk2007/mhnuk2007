@@ -1,5 +1,9 @@
 <img src="./assets/mohan-lal.svg" alt="Mohan Lal · Java Backend Engineer" width="100%" />
 
+# Mohan Lal — Java Backend Engineer
+
+Karachi, Pakistan · Remote
+
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=21&pause=1400&color=65E7D5&center=true&vCenter=true&width=760&height=36&lines=Java+Backend+Engineer;Spring+Boot+%C2%B7+Jakarta+EE;Distributed+Systems;Eclipse+%2F+Jakarta+EE+Open-Source+Contributor" alt="Java Backend Engineer · Spring Boot · Jakarta EE · Distributed Systems · Eclipse/Jakarta EE Open-Source Contributor" />
 </p>
