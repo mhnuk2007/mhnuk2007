@@ -8,6 +8,7 @@ Karachi, Pakistan · Remote
   <a href="https://mhnuk2007.tech/"><strong>Portfolio</strong></a> &nbsp;·&nbsp;
   <a href="https://linkedin.com/in/mhnuk2007/">LinkedIn</a> &nbsp;·&nbsp;
   <a href="https://finsim.mhnuk2007.tech/cockpit/">FinSim demo</a> &nbsp;·&nbsp;
+  <a href="https://github.com/mhnuk2007">GitHub Profile</a> &nbsp;·&nbsp;
   <a href="https://github.com/mhnuk2007/my-contributions">Contributions</a>
 </p>
 
