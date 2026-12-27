@@ -5,10 +5,6 @@
 Karachi, Pakistan · Remote
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=21&pause=1400&color=65E7D5&center=true&vCenter=true&width=760&height=36&lines=Java+Backend+Engineer;Spring+Boot+%C2%B7+Jakarta+EE;Distributed+Systems;Eclipse+%2F+Jakarta+EE+Open-Source+Contributor" alt="Java Backend Engineer · Spring Boot · Jakarta EE · Distributed Systems · Eclipse/Jakarta EE Open-Source Contributor" />
-</p>
-
-<p align="center">
   <a href="https://mhnuk2007.tech/"><strong>Portfolio</strong></a> &nbsp;·&nbsp;
   <a href="https://linkedin.com/in/mhnuk2007/">LinkedIn</a> &nbsp;·&nbsp;
   <a href="https://finsim.mhnuk2007.tech/cockpit/">FinSim demo</a> &nbsp;·&nbsp;
@@ -19,30 +15,35 @@ Karachi, Pakistan · Remote
   <img src="https://skillicons.dev/icons?i=java,spring,postgresql,kafka,docker,kubernetes,react,nextjs,typescript,angular,maven,gradle&theme=dark&perline=12" alt="Java, Spring, PostgreSQL, Kafka, Docker, Kubernetes, React, Next.js, TypeScript, Angular, Maven, Gradle" />
 </p>
 
-I’m **Mohan Lal**, a self-taught Java backend engineer. I created [FinSim](https://github.com/mhnuk2007/finsim), an open-source payment network simulator built with **Spring Boot** and **React**, and I’m its [lead maintainer](https://github.com/mhnuk2007/finsim/blob/main/GOVERNANCE.md). I also write **Jakarta EE** compatibility tests — I’m especially interested in what happens when a transaction ends, a response goes missing, or two Java runtimes interpret the same API differently.
+I build **Java and Spring Boot** services and write compatibility tests for **Jakarta EE**. I created and maintain [FinSim](https://github.com/mhnuk2007/finsim) to explore how payment systems recover when a bank moves money but its reply never arrives.
 
-| Proof | Detail |
+I’m self-taught and open to **remote Java backend roles**. [Connect on LinkedIn](https://www.linkedin.com/in/mhnuk2007/).
+
+## Open-source work
+
+| Project | My work |
 | --- | --- |
-| **[Eclipse GlassFish 8.0.5](https://github.com/eclipse-ee4j/glassfish/releases/tag/8.0.5)** | Credited by name in the release notes and [OmniFish announcement](https://omnifish.ee/eclipse-glassfish-8-0-5/) for a [MongoDB smoke test for Jakarta Data repositories](https://github.com/eclipse-ee4j/glassfish/pull/26218) |
-| **[Eclipse JNoSQL 1.1.17](https://www.eclipse.org/lists/jnosql-dev/msg00711.html)** | Thanked by name by Otavio Santana in the release announcement |
-| **Upstream record** | [**19 merged pull requests** in Eclipse, Jakarta EE and Spring-ecosystem projects (21 merged upstream in total)](https://github.com/mhnuk2007/my-contributions), as of December 24, 2026 |
-| **[FinSim](https://finsim.mhnuk2007.tech/cockpit/)** | Pre-alpha, synthetic-data payment simulator — [try the Simulation Cockpit](https://finsim.mhnuk2007.tech/cockpit/) |
+| [FinSim](https://github.com/mhnuk2007/finsim) | I maintain the payment simulator and review contributions. **14 external contributors** authored **99 merged PRs** through December 27, 2026, excluding bots. |
+| [Jakarta Data TCK Runner](https://github.com/mhnuk2007/jakarta-data-tck-ee-runner) | I built a Maven and Arquillian runner to isolate compatibility tests and compare results across Java runtimes. |
+| [Upstream contributions](https://github.com/mhnuk2007/my-contributions) | **21 merged PRs** outside my own repositories through December 27, 2026, including **19** in Eclipse, Jakarta EE and the Spring ecosystem. |
 
-## ▸ Eclipse release recognition
+## Eclipse release recognition
 
 **[Eclipse JNoSQL 1.1.17](https://www.eclipse.org/lists/jnosql-dev/msg00711.html)** · Otavio Santana thanked me by name in the release announcement. I added [asynchronous repository methods](https://github.com/eclipse-jnosql/jnosql/pull/764) using `CompletionStage`, improved [service discovery across class loaders](https://github.com/eclipse-jnosql/jnosql/pull/769) and fixed [access to page totals after a transaction ends](https://github.com/eclipse-jnosql/jnosql-extensions/pull/209).
 
 **[Eclipse GlassFish 8.0.5](https://github.com/eclipse-ee4j/glassfish/releases/tag/8.0.5)** · My first GlassFish contribution was a [MongoDB smoke test for Jakarta Data repositories](https://github.com/eclipse-ee4j/glassfish/pull/26218). Both the release notes and the [OmniFish announcement](https://omnifish.ee/eclipse-glassfish-8-0-5/) credit that work.
 
-## ▸ FinSim · What happens when a payment times out?
+## FinSim · What happens when a payment times out?
 
 A bank credits a customer’s account, but its reply gets lost. **Can the sender safely retry?**
 
-In [this simulated transfer](https://github.com/mhnuk2007/finsim/blob/main/docs/scenarios/lost-credit-timeout-and-recovery.yaml), FinSim records the outcome as `UNKNOWN` and blocks a new attempt until it reconciles the transfer with the receiving bank. The replay checks both balances to confirm the money moved exactly once.
+In [this simulation](https://github.com/mhnuk2007/finsim/blob/main/docs/scenarios/lost-credit-timeout-and-recovery.yaml), FinSim records the transfer as `UNKNOWN` and blocks a retry with the same key. During resolution, it checks the original debit and credit. If both banks confirm completion, FinSim closes the transfer without sending another credit.
 
-You can reproduce this failure with synthetic money. Four sample banks implement the same HTTP contract in Java, Python, TypeScript and Go.
+**Try it in [Demo Mode](https://finsim.mhnuk2007.tech/cockpit/?tab=workbench&mode=demo&network=sandbox).** In a fresh tab, select **Lost Ack After Processing ($50)** once, then **Resolve Transfer**. The recipient’s balance stays at **$550** as the transfer changes from `UNKNOWN` to `COMPLETED`.
 
-**[Try the Simulation Cockpit](https://finsim.mhnuk2007.tech/cockpit/)** · [Source](https://github.com/mhnuk2007/finsim) · [Docs](https://finsim.mhnuk2007.tech/) · [Contribute a sample bank](https://github.com/mhnuk2007/finsim/blob/main/CONTRIBUTING.md)
+Four sample banks implement the same HTTP contract in Java, Python, TypeScript and Go.
+
+I introduced the [Volunteer Maintainer Program](https://github.com/mhnuk2007/finsim/blob/main/docs/maintainer-program.md) to share code review and mentoring across the project. [Read the community discussion](https://github.com/mhnuk2007/finsim/issues/427) or [start contributing](https://github.com/mhnuk2007/finsim/blob/main/CONTRIBUTING.md).
 
 <details>
 <summary><strong>Inside FinSim</strong> · Replay the scenario and explore the architecture</summary>
@@ -60,7 +61,7 @@ finsim scenario run docs/scenarios/lost-credit-timeout-and-recovery.yaml --verif
 
 </details>
 
-## ▸ Jakarta EE · Testing across Java runtimes
+## Jakarta EE · Testing across Java runtimes
 
 I built the [Jakarta Data TCK Runner](https://github.com/mhnuk2007/jakarta-data-tck-ee-runner) to run individual tests from the Jakarta Data 1.1 Technology Compatibility Kit (TCK) without rebuilding an application server. It uses Maven and Arquillian to launch tests and compares Surefire reports side by side.
 
@@ -79,9 +80,7 @@ I built the [Jakarta Data TCK Runner](https://github.com/mhnuk2007/jakarta-data-
 
 </details>
 
-## ▸ Selected upstream contributions
-
-My [public contribution inventory](https://github.com/mhnuk2007/my-contributions) records **19 merged upstream pull requests in Eclipse, Jakarta EE and Spring-ecosystem projects (21 merged upstream in total)** as of December 24, 2026.
+## Selected upstream contributions
 
 | Project | Selected merged work |
 | --- | --- |
@@ -100,9 +99,9 @@ My [public contribution inventory](https://github.com/mhnuk2007/my-contributions
 
 </details>
 
-## ▸ More projects
+## More projects
 
-- **[College Teachers Seniority & Retirement Portal](https://seniorityportal.mhnuk2007.tech/)** · An independent civic project for educators in Sindh (not an official Government of Sindh website). It brings 8,634 officers across 24 seniority lists, retirement schedules and pension estimates into one searchable Next.js application. Source repository is private.
+- **[College Teachers Seniority & Retirement Portal](https://seniorityportal.mhnuk2007.tech/)** · An independent civic project for educators in Sindh (not an official Government of Sindh website). It brings seniority lists, retirement schedules and pension estimates into one searchable Next.js application. Source repository is private.
 - **[Distributed Job Scheduler](https://github.com/mhnuk2007/jobscheduler)** · Spring Boot workers use PostgreSQL’s `FOR UPDATE SKIP LOCKED` to claim jobs concurrently. Failed jobs retry with exponential backoff and can be replayed after retries run out, supporting reliable execution across worker replicas.
 - **[Online Exam & Result Management System](https://github.com/mhnuk2007/oerms)** · A Next.js interface and Spring Boot services for creating exams, submitting attempts and processing results, with Kafka for asynchronous events.
 
@@ -123,11 +122,11 @@ I’m also exploring Spring AI and vector search with pgvector. I keep my [Java 
 
 ---
 
-I’m open to **remote Java backend and enterprise Java roles**. If you’re working on payment recovery or Jakarta EE compatibility, I’d love to compare notes.
+If you’re working on payment recovery or Jakarta EE compatibility, I’d love to compare notes.
 
 [Connect on LinkedIn](https://linkedin.com/in/mhnuk2007/) · [Visit my portfolio](https://mhnuk2007.tech/) · [LeetCode](https://leetcode.com/u/mhnuk2007/)
 
-## ▸ GitHub stats
+## GitHub stats
 
 <p align="center">
   <img width="49%" align="top" src="https://github-readme-stats.vercel.app/api?username=mhnuk2007&show_icons=true&hide_border=true&bg_color=0b1428&title_color=65e7d5&text_color=e6edf3&icon_color=20d8ce&ring_color=20d8ce&card_width=430" alt="GitHub statistics" />
